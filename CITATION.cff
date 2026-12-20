@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the book as below."
+title: "BioML-Book: data and materials for the book BioML: Machine Learning in Biomedicine"
+type: dataset
+authors:
+  - family-names: Zhou
+    given-names: Yi-Hui
+repository-code: "https://github.com/BioML-Book/BioML-Book"
+license: CC-BY-NC-ND-4.0
+preferred-citation:
+  type: book
+  title: "BioML: Machine Learning in Biomedicine"
+  authors:
+    - family-names: Zhou
+      given-names: Yi-Hui
+  edition: "3rd"
+  year: 2026
+  publisher:
+    name: "Zhou's Lab"
+    city: Raleigh
+    region: "North Carolina"
+    country: US
